@@ -44,4 +44,4 @@ Promise.all(["file1.txt", "file2.txt", "file3.txt"].map(fileName => {
 
 ## Caveats
 
-Promise.reduce will start calling the reducer as soon as possible, this is why you might want to use it over Promise.all (which awaits for the entire array before you can call Array#reduce on it).
+`Promise.reduce` will start calling the reducer as soon as possible, this is why you might want to use it over `Promise.all` (which awaits for the entire array before you can call `Array#reduce` on it).
