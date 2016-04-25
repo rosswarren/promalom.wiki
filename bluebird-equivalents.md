@@ -36,7 +36,7 @@ Or with ES6
 Promise.all(["file1.txt", "file2.txt", "file3.txt"].map(fileName => {
     return fs.readFileAsync(fileName, "utf8").then(contents => parseInt(contents, 10));
 })).then(totals => {
-    return totals.reduce((total, fileTotal) => total + fileTotal))
+    return totals.reduce((total, fileTotal) => total + fileTotal)
 }).then(total => {
     // Total is 30
 });
